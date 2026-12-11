@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Privacy Policy for Bahri World Pathways."><title>Privacy Policy | Bahri World Pathways</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../styles.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7MCZ5BEL1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q7MCZ5BEL1', { anonymize_ip: true });
+  document.addEventListener('click', function(event) {
+    var link = event.target.closest('a[href]');
+    if (!link || typeof gtag !== 'function') return;
+    var href = link.getAttribute('href') || '';
+    if (/^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)\//i.test(href) || /whatsapp/i.test(link.textContent || '')) {
+      gtag('event', 'whatsapp_click', { link_url: link.href });
+    } else if (/^mailto:/i.test(href)) {
+      gtag('event', 'email_click', { link_url: href });
+    }
+  });
+</script>
+
+</head><body><header class="site-header"><div class="container nav-wrap"><a class="brand" href="../index.html"><span class="brand-mark">B<span>✦</span></span><span class="brand-copy"><strong>BAHRI</strong><small>WORLD <b>PATHWAYS</b></small></span></a><a class="nav-cta" href="../index.html#contact">Contact Us</a></div></header><main class="privacy-page"><article class="privacy-content"><div class="eyebrow dark">YOUR INFORMATION MATTERS</div><h1>Privacy Policy</h1><p><strong>Last updated: 30 November 2026</strong></p><p>Bahri World Pathways (“we”, “us” or “our”) respects your privacy. This policy explains how information may be collected and used when you visit our website or contact us about travel, visitor visa or education guidance.</p><h2>1. Information you choose to provide</h2><p>When you submit an enquiry, we may receive your name, phone number, email address, the service you are interested in and the message you choose to send. Please do not send passwords, one-time passcodes (OTPs), full payment-card details or unnecessary sensitive identity or financial information through this website or social media.</p><h2>2. How we use information</h2><p>We use enquiry information to respond to your questions, understand the assistance you are seeking, communicate with you and provide the guidance you request. We do not claim that submitting an enquiry creates a client relationship or guarantees any visa or education outcome.</p><h2>3. Communication services</h2><p>If you choose WhatsApp, Telegram or email, your message will be handled through the relevant third-party service and its own privacy terms. This website does not currently provide a client account or an online application portal.</p><h2>4. Sharing and disclosure</h2><p>We do not sell your enquiry details. We may use service providers involved in communications or website hosting, and may disclose information where required by applicable law or to protect our rights. We will not submit an application or share your documents with an authority or institution on your behalf without your instruction.</p><h2>5. Storage and security</h2><p>We take reasonable care when handling enquiry information. No website, email service or internet transmission can be guaranteed to be completely secure. Please share only information necessary for an initial enquiry.</p><h2>6. Retention and your choices</h2><p>We retain enquiry communications only for as long as reasonably needed to respond, provide requested assistance, maintain business records or meet legal requirements. You may contact us to request access to, correction of or deletion of information you have shared, subject to applicable legal obligations.</p><h2>7. Cookies, analytics and visit counting</h2><p>This website uses a simple visit counter hosted on Cloudflare to display an aggregate total of website page visits. When a page loads, the browser sends a request to the counter service, which increments the total count. The counter is not designed to identify individual visitors or distinguish unique people; repeat visits and page refreshes may be counted again. Cloudflare processes the request to provide this service under its own privacy and security practices. The website does not use this counter to create advertising profiles.</p><p>We may add or change analytics tools in the future. If that happens, this policy will be updated to explain the tools and any related choices.</p><h2>8. Children</h2><p>This website is intended for people seeking travel or education guidance. A parent or legal guardian should make enquiries on behalf of a child where appropriate.</p><h2>9. Changes to this policy</h2><p>We may update this policy from time to time. The latest version will be published on this page with an updated date.</p><h2>10. Business and licence information</h2><p>Bahri World Pathways is identified on the licence supplied by the business as a Travel Agency and Consultancy authorised under the Punjab Travel Professionals' Regulation Act, 2012. Licence number: 1916/MC-6/MA-2/JAL FN: 2261. The certificate states an effective date of 25 June 2026 and an expiry date of 24 June 2031.</p><h2>11. Contact</h2><p>For privacy-related questions, contact:<br><strong>Bahri World Pathways</strong><br>First Floor, SCO 726, Opposite Street No. 5, Central Town, Jalandhar City, Punjab – 144001, India<br>Email: <a href="mailto:Bahriworldpathways@gmail.com">Bahriworldpathways@gmail.com</a><br>Phone / WhatsApp: <a href="https://wa.me/917812800007">+91 78128 00007</a></p><p><a href="../index.html">← Back to homepage</a></p></article></main><footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Bahri World Pathways. All rights reserved.</span><span>Visa decisions are made by the relevant government authorities.</span></div>
+<div id="bwp-visitor-counter" style="margin:12px auto 0;text-align:center;font-size:13px;color:inherit;opacity:.85" aria-live="polite">
+  Website visits: <span id="bwp-visitor-count">Loading…</span>
+</div>
+<script>
+(function () {
+  var output = document.getElementById("bwp-visitor-count");
+  if (!output) return;
+  fetch("https://bahri-visitor-counter.rajesh-bahrielectronics.workers.dev", { method: "GET", mode: "cors", credentials: "omit", cache: "no-store" })
+    .then(function (response) { if (!response.ok) throw new Error("Counter unavailable"); return response.json(); })
+    .then(function (data) { output.textContent = Number(data.total_visits).toLocaleString("en-IN"); })
+    .catch(function () { output.textContent = "Temporarily unavailable"; });
+})();
+</script>
+</footer>
+  <!-- Botpress Webchat: Bahri Assistant -->
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/cc6f31d5-6264-4b07-9ee9-460c54111973/config")
+      .then(function (response) {
+        if (!response.ok) throw new Error("Unable to load Bahri Assistant configuration");
+        return response.json();
+      })
+      .then(function (data) {
+        if (window.VdkEdgeWebchat && data && data.webchat) {
+          window.VdkEdgeWebchat.mount({
+            ...data.webchat,
+            mode: "bubble",
+            baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+            botId: "cc6f31d5-6264-4b07-9ee9-460c54111973"
+          });
+        }
+      })
+      .catch(function (error) {
+        console.error("Bahri Assistant webchat could not be loaded:", error);
+      });
+  </script>
+
+</body></html>

@@ -1,0 +1,11 @@
+BAHRI WORLD PATHWAYS — SOCIAL SHARING / FAVICON UPDATE
+
+This package adds:
+- assets/bahri-world-pathways-logo.png (brand logo)
+- assets/favicon.png (browser tab icon)
+- assets/bahri-social-preview.jpg (1200 x 630 social sharing preview)
+- Open Graph and Twitter Card metadata in the homepage index.html
+
+Deploy the entire folder to the existing Cloudflare Pages project.
+After deployment, share https://bahriworldpathways.com/ and check the preview.
+Social platforms may cache old previews; use their link debugger/refresh tool or wait for cache refresh if the old image appears.

@@ -1,0 +1,17 @@
+BAHRI WORLD PATHWAYS — MOBILE CHATBOT SIZE AND BUTTON POSITION FIX
+
+Changes:
+- Added a mobile-only compact size for the Botpress chat panel.
+- Mobile chat panel is limited to 72% of viewport height (maximum 620px) and 380px width, with viewport margins.
+- Chat launcher is positioned bottom-right.
+- WhatsApp remains independently positioned bottom-left.
+- Desktop styles and existing WhatsApp link are unchanged.
+- The Botpress embed script and bot ID are unchanged.
+
+The CSS uses Botpress's documented .bpWebchat and .bpFabWrapper selectors.
+If the Vdk Edge runtime changes its internal markup, the size override may need
+adjustment to match the runtime's rendered elements.
+
+DEPLOY
+Upload the CONTENTS of this ZIP to the existing Cloudflare Pages project.
+Then test on a mobile browser in a private/incognito tab or clear the site cache.

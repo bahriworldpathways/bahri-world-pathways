@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Testimonials | Bahri World Pathways</title><meta name="description" content="Share your genuine experience with Bahri World Pathways. Client feedback is published only with permission.">
+<link rel="stylesheet" href="../styles.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7MCZ5BEL1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q7MCZ5BEL1', { anonymize_ip: true });
+  document.addEventListener('click', function(event) {
+    var link = event.target.closest('a[href]');
+    if (!link || typeof gtag !== 'function') return;
+    var href = link.getAttribute('href') || '';
+    if (/^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)\//i.test(href) || /whatsapp/i.test(link.textContent || '')) {
+      gtag('event', 'whatsapp_click', { link_url: link.href });
+    } else if (/^mailto:/i.test(href)) {
+      gtag('event', 'email_click', { link_url: href });
+    }
+  });
+</script>
+
+</head><body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="../index.html"><span class="brand-mark">B<span>✦</span></span><span class="brand-copy"><strong>BAHRI</strong><small>WORLD <b>PATHWAYS</b></small></span></a><a class="nav-cta" href="../index.html#contact">Contact Us</a></div></header>
+<main class="section"><div class="container" style="max-width:850px">
+<div class="eyebrow dark">CLIENT EXPERIENCES</div><h1 style="font:700 clamp(34px,4vw,46px)/1.14 Manrope;color:#10243d">Customer <em style="font-style:normal;color:#c83d43">Testimonials</em></h1>
+<p style="font-size:14px;line-height:1.9;color:#697585">We value every person who chooses to speak with Bahri World Pathways. Genuine client feedback will be published here only with the client's permission and in their own words.</p>
+<div class="review-invite" style="display:flex;gap:20px;align-items:flex-start;background:#f7f7f4;border:1px solid #e6e8e4;padding:27px;margin-top:28px"><span style="font:70px Georgia;color:#c83d43;line-height:.8">“</span><div><strong style="font:700 17px Manrope;color:#10243d">Have you worked with us?</strong><p style="font-size:12px;line-height:1.8;color:#6d7884">Your honest feedback helps others understand what it is like to work with Bahri World Pathways.</p><a class="btn btn-primary" href="https://wa.me/917812800007?text=Hello%2C%20I%20would%20like%20to%20share%20feedback%20about%20my%20experience%20with%20Bahri%20World%20Pathways.">Share your feedback ↗</a></div></div>
+<p style="font-size:11px;color:#89939b;margin-top:18px">No testimonials, client identities, ratings or visa outcomes are invented or implied on this website.</p>
+<p><a href="../index.html">← Back to homepage</a></p></div></main>
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Bahri World Pathways</span><span>Visa decisions are made by the relevant government authorities.</span></div>
+<div id="bwp-visitor-counter" style="margin:12px auto 0;text-align:center;font-size:13px;color:inherit;opacity:.85" aria-live="polite">
+  Website visits: <span id="bwp-visitor-count">Loading…</span>
+</div>
+<script>
+(function () {
+  var output = document.getElementById("bwp-visitor-count");
+  if (!output) return;
+  fetch("https://bahri-visitor-counter.rajesh-bahrielectronics.workers.dev", { method: "GET", mode: "cors", credentials: "omit", cache: "no-store" })
+    .then(function (response) { if (!response.ok) throw new Error("Counter unavailable"); return response.json(); })
+    .then(function (data) { output.textContent = Number(data.total_visits).toLocaleString("en-IN"); })
+    .catch(function () { output.textContent = "Temporarily unavailable"; });
+})();
+</script>
+</footer>
+  <!-- Botpress Webchat: Bahri Assistant -->
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/cc6f31d5-6264-4b07-9ee9-460c54111973/config")
+      .then(function (response) {
+        if (!response.ok) throw new Error("Unable to load Bahri Assistant configuration");
+        return response.json();
+      })
+      .then(function (data) {
+        if (window.VdkEdgeWebchat && data && data.webchat) {
+          window.VdkEdgeWebchat.mount({
+            ...data.webchat,
+            mode: "bubble",
+            baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+            botId: "cc6f31d5-6264-4b07-9ee9-460c54111973"
+          });
+        }
+      })
+      .catch(function (error) {
+        console.error("Bahri Assistant webchat could not be loaded:", error);
+      });
+  </script>
+
+</body></html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visa Disclaimer | Bahri World Pathways</title><meta name="description" content="Important visa decision and service information for Bahri World Pathways clients.">
+<link rel="stylesheet" href="../styles.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7MCZ5BEL1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q7MCZ5BEL1', { anonymize_ip: true });
+  document.addEventListener('click', function(event) {
+    var link = event.target.closest('a[href]');
+    if (!link || typeof gtag !== 'function') return;
+    var href = link.getAttribute('href') || '';
+    if (/^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)\//i.test(href) || /whatsapp/i.test(link.textContent || '')) {
+      gtag('event', 'whatsapp_click', { link_url: link.href });
+    } else if (/^mailto:/i.test(href)) {
+      gtag('event', 'email_click', { link_url: href });
+    }
+  });
+</script>
+
+</head><body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="../index.html"><span class="brand-mark">B<span>✦</span></span><span class="brand-copy"><strong>BAHRI</strong><small>WORLD <b>PATHWAYS</b></small></span></a><a class="nav-cta" href="../index.html#contact">Contact Us</a></div></header>
+<main class="privacy-page"><article class="privacy-content"><div class="eyebrow dark">IMPORTANT INFORMATION</div><h1>Visa Disclaimer</h1>
+<p>Bahri World Pathways provides travel agency and consultancy assistance, including guidance with visitor visa processes, forms, document preparation and related enquiries.</p>
+<h2>Independent consultancy</h2><p>Bahri World Pathways is an independent travel agency and consultancy. It is not an embassy, consulate, immigration department or government authority, and it does not represent or control the decisions of any such authority.</p>
+<h2>Professional service fees and third-party charges</h2><p>Any prices displayed on this website are indicative starting professional service fees only. The final professional fee depends on the service requested, the destination and the complexity and scope of the case. A written quotation will be provided before work begins. Government, embassy, consular, visa application centre, biometric, courier, translation, university, tuition and other third-party charges are separate and may change without notice.</p>
+<h2>Information and no legal guarantee</h2><p>Website content and consultation guidance are provided for general informational and service-support purposes. They are not a guarantee of visa approval, admission, employment, immigration status or any other result. Applicants should check current requirements with the relevant official authority and seek qualified legal advice where needed.</p>
+<h2>Visa decisions</h2><p>All visa decisions are made solely by the relevant government authorities. Bahri World Pathways does not issue visas and cannot guarantee visa approval, processing times, appointments or any particular outcome.</p>
+<h2>Applicant responsibility</h2><p>Applicants are responsible for ensuring that all information and documents they provide are complete, accurate and truthful. Any forms or draft materials should be carefully reviewed by the applicant before submission.</p>
+<h2>Individual circumstances</h2><p>Requirements and procedures may change and can vary by destination and individual circumstances. Information provided by Bahri World Pathways is guidance based on the details available at the time and should not be treated as a promise of an outcome.</p>
+<h2>Government fees and third-party decisions</h2><p>Government fees, appointment availability and processing decisions are controlled by the relevant authorities or third parties, not by Bahri World Pathways.</p>
+<p>For assistance, contact <a href="mailto:Bahriworldpathways@gmail.com">Bahriworldpathways@gmail.com</a> or <a href="https://wa.me/917812800007">+91 78128 00007</a>.</p><p><a href="../index.html">← Back to homepage</a></p></article></main>
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Bahri World Pathways</span></div>
+<div id="bwp-visitor-counter" style="margin:12px auto 0;text-align:center;font-size:13px;color:inherit;opacity:.85" aria-live="polite">
+  Website visits: <span id="bwp-visitor-count">Loading…</span>
+</div>
+<script>
+(function () {
+  var output = document.getElementById("bwp-visitor-count");
+  if (!output) return;
+  fetch("https://bahri-visitor-counter.rajesh-bahrielectronics.workers.dev", { method: "GET", mode: "cors", credentials: "omit", cache: "no-store" })
+    .then(function (response) { if (!response.ok) throw new Error("Counter unavailable"); return response.json(); })
+    .then(function (data) { output.textContent = Number(data.total_visits).toLocaleString("en-IN"); })
+    .catch(function () { output.textContent = "Temporarily unavailable"; });
+})();
+</script>
+</footer>
+  <!-- Botpress Webchat: Bahri Assistant -->
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/cc6f31d5-6264-4b07-9ee9-460c54111973/config")
+      .then(function (response) {
+        if (!response.ok) throw new Error("Unable to load Bahri Assistant configuration");
+        return response.json();
+      })
+      .then(function (data) {
+        if (window.VdkEdgeWebchat && data && data.webchat) {
+          window.VdkEdgeWebchat.mount({
+            ...data.webchat,
+            mode: "bubble",
+            baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+            botId: "cc6f31d5-6264-4b07-9ee9-460c54111973"
+          });
+        }
+      })
+      .catch(function (error) {
+        console.error("Bahri Assistant webchat could not be loaded:", error);
+      });
+  </script>
+
+</body></html>
