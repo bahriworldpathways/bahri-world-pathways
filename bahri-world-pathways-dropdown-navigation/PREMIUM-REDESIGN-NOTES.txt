@@ -1,0 +1,26 @@
+BAHRI WORLD PATHWAYS — PREMIUM CORPORATE HOMEPAGE REFINEMENT
+
+This package is a separate working copy based on the uploaded dropdown-navigation ZIP.
+Design direction: Premium Corporate, navy blue + champagne gold + clean ivory.
+
+WHAT CHANGED
+- Updated styles.css only, by appending a visual refinement layer.
+- Refined header, navigation dropdowns, hero, trust strip, service cards, conversion band,
+  about section, founder section, pricing cards, consultant section, FAQ, enquiry section,
+  information-centre promotion, footer and responsive spacing.
+- Improved small-screen layout and reduced-motion accessibility.
+
+WHAT WAS NOT CHANGED
+- index.html, script.js, all page content, internal URLs and asset files.
+- Botpress bot ID and runtime configuration.
+- Floating WhatsApp link and number (+91 78128 00007).
+- Visitor counter endpoint and markup.
+- Google Analytics 4 code and measurement ID.
+- Enquiry form fields, WhatsApp/email submission behavior and consent text.
+- Privacy policy, disclaimer, sitemap and Information Centre pages.
+
+IMPORTANT
+- This is a review package, not a live deployment.
+- Do not upload over the live website until the owner has reviewed and approved it.
+- Test desktop and mobile navigation, Botpress, WhatsApp, enquiry form, visitor counter,
+  analytics and all important internal links on a staging/preview deployment first.

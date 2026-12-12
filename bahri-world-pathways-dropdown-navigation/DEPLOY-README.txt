@@ -31,3 +31,6 @@ The mobile override targets Botpress's documented .bpWebchat and .bpFabWrapper
 CSS hooks. The supplied embed is Vdk Edge Webchat; if its runtime uses different
 internal selectors, this CSS may not control its panel dimensions. In that case,
 send a fresh mobile screenshot after deployment and we can refine the selector.
+
+PRIVACY POLICY UPDATE — 11 DECEMBER 2026
+The legal/privacy-policy.html page now explains the personal information (PII) that may be provided through enquiries and Smart Planning Tools, the WhatsApp hand-off workflow, Botpress chatbot processing, Google Analytics 4, the Cloudflare visit counter, third-party providers, retention, security and privacy requests. Review this policy against your actual operating practices and any provider settings before deployment. This website package does not add a consent-management banner or a backend data store.

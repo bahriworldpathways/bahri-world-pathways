@@ -1,0 +1,13 @@
+BAHRI WORLD PATHWAYS — SMART TOOLS IMPLEMENTATION
+
+Added in this review package:
+1. University & Course Finder request form. Captures country, study level, subject, intake, qualification, score band, budget band and contact details. It sends the enquiry to the user's WhatsApp app for review and manual sending. It is not a live university/course database. Course availability, entry criteria and fees must be confirmed with institutions.
+2. Visa Pre-Assessment request form. Captures broad trip purpose, destination, timeline, prior application/refusal and funding category. It does not calculate eligibility or predict outcomes. It sends a WhatsApp draft for the visitor to review and send.
+3. Appointment Request form. Captures consultation topic, meeting type, preferred date/time and contact details. It sends a WhatsApp request; no calendar integration or automatic confirmation is connected. The team must confirm availability manually.
+
+IMPORTANT OPERATIONAL LIMITS
+- No backend database, email delivery service, live university API, visa authority API, calendar integration or appointment availability system is configured in this static website package.
+- Forms open WhatsApp with a prefilled message to +91 78128 00007. The visitor must press Send. No form submission is stored by this website.
+- Do not ask visitors for passport numbers, Aadhaar numbers, bank details, passwords, OTPs or identity-document uploads in these forms.
+- Existing homepage files and integrations are retained. The new Smart Tools page also includes the existing Botpress webchat, visitor counter and WhatsApp contact.
+- The live website has not been changed. Deploy only after local review and approval.

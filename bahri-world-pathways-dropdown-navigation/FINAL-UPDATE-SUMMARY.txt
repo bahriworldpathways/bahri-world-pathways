@@ -1,0 +1,29 @@
+BAHRI WORLD PATHWAYS — CONSOLIDATED WEBSITE UPDATE
+
+This package combines the existing Premium Corporate review website, Smart Tools, privacy-policy update and client testimonial submission workflow with the latest homepage pricing, licence-transparency and SEO edits.
+
+LATEST HOMEPAGE UPDATES
+1. SEO title: Bahri World Pathways | Visa & Study Abroad Consultants in Jalandhar
+2. Meta description updated to the supplied destination-focused wording.
+3. Open Graph title/description updated to align with the homepage SEO positioning.
+4. Pricing now distinguishes the confirmed Canada Visitor Visa consultancy fee (INR 6,999) from other destinations, which are quoted after consultation.
+5. Education & Student Visa Assistance remains from INR 5,000 onwards.
+6. Added explanations of consultancy scope and third-party costs charged separately.
+7. Added a no-guarantee statement for visa, admission or immigration outcomes.
+8. Licence card includes the business-provided licence number and validity dates, plus an explicit note that a certificate scan and individual government verification reference have not yet been supplied. No certificate was fabricated or recreated.
+
+EXISTING FEATURES RETAINED FROM THE BASE PACKAGE
+- Premium corporate homepage styling and existing pages.
+- University & Course Finder, Visa Pre-Assessment and Appointment Request tools.
+- Client testimonial submission page with consent and manual approval requirement.
+- Testimonial form prepares WhatsApp and email messages for the client to send; static hosting does not automatically store or transmit submissions.
+- Updated Privacy Policy.
+- Botpress Global Visa Guide integration, WhatsApp contact, visitor counter and GA4 integration.
+- Existing information-centre pages, navigation, assets, social-sharing metadata and legal disclaimer.
+
+IMPORTANT BEFORE DEPLOYMENT
+- The licence certificate image/PDF and an official individual government verification URL/reference are not included because they have not been provided or independently established. Upload the original certificate before adding a view/download link.
+- Confirm the displayed licence number and validity dates against the original licence before publishing.
+- Destination prices other than Canada are intentionally shown as quote after consultation; no unconfirmed prices have been invented.
+- Test all Smart Tools, WhatsApp, email links, Botpress, visitor counter and enquiry flows in a local preview before deploying.
+- This ZIP does not itself deploy or modify the live website.

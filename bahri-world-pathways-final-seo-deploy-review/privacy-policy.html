@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/legal/privacy-policy.html"><link rel="canonical" href="/legal/privacy-policy.html"><title>Privacy Policy | Bahri World Pathways</title>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7MCZ5BEL1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q7MCZ5BEL1', { anonymize_ip: true });
+  document.addEventListener('click', function(event) {
+    var link = event.target.closest('a[href]');
+    if (!link || typeof gtag !== 'function') return;
+    var href = link.getAttribute('href') || '';
+    if (/^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)\//i.test(href) || /whatsapp/i.test(link.textContent || '')) {
+      gtag('event', 'whatsapp_click', { link_url: link.href });
+    } else if (/^mailto:/i.test(href)) {
+      gtag('event', 'email_click', { link_url: href });
+    }
+  });
+</script>
+
+</head><body><p>Privacy Policy moved. <a href="/legal/privacy-policy.html">Open Privacy Policy</a>.</p>
+<div id="bwp-visitor-counter" style="margin:12px auto 0;text-align:center;font-size:13px;color:inherit;opacity:.85" aria-live="polite">
+  Website visits: <span id="bwp-visitor-count">Loading…</span>
+</div>
+<script>
+(function () {
+  var output = document.getElementById("bwp-visitor-count");
+  if (!output) return;
+  fetch("https://bahri-visitor-counter.rajesh-bahrielectronics.workers.dev", { method: "GET", mode: "cors", credentials: "omit", cache: "no-store" })
+    .then(function (response) { if (!response.ok) throw new Error("Counter unavailable"); return response.json(); })
+    .then(function (data) { output.textContent = Number(data.total_visits).toLocaleString("en-IN"); })
+    .catch(function () { output.textContent = "Temporarily unavailable"; });
+})();
+</script>
+
+  <!-- Botpress Webchat: Bahri Assistant -->
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/cc6f31d5-6264-4b07-9ee9-460c54111973/config")
+      .then(function (response) {
+        if (!response.ok) throw new Error("Unable to load Bahri Assistant configuration");
+        return response.json();
+      })
+      .then(function (data) {
+        if (window.VdkEdgeWebchat && data && data.webchat) {
+          window.VdkEdgeWebchat.mount({
+            ...data.webchat,
+            mode: "bubble",
+            baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+            botId: "cc6f31d5-6264-4b07-9ee9-460c54111973"
+          });
+        }
+      })
+      .catch(function (error) {
+        console.error("Bahri Assistant webchat could not be loaded:", error);
+      });
+  </script>
+
+</body></html>

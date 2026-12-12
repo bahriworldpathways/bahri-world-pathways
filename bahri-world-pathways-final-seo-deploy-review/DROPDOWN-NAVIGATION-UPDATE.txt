@@ -1,0 +1,22 @@
+BAHRI WORLD PATHWAYS — DROPDOWN NAVIGATION UPDATE
+
+This package adds dropdown navigation to:
+- Information Centre
+- Study Abroad (10 country pages)
+- Visa Information (6 visitor visa guides)
+- Free Resources (5 checklists)
+- About Us (homepage shortcuts to Services, Founder, Consultants and FAQs)
+
+Behavior:
+- Desktop: dropdowns open on hover and keyboard focus.
+- Mobile: use the small chevron button beside a menu title to expand/collapse its submenu.
+- Parent menu labels remain clickable and open their overview pages.
+- Styling uses the existing navy-and-gold brand palette.
+
+Deployment:
+1. Extract this ZIP.
+2. Upload/deploy the complete extracted website folder to the existing Cloudflare Pages project.
+3. Do not deploy only index.html; keep all folders and assets.
+4. After deployment, test dropdowns on desktop (hover) and mobile (tap the chevron).
+
+Existing page content, images, Botpress embed, WhatsApp integration, analytics snippets, and social-sharing assets are retained from the uploaded source ZIP.

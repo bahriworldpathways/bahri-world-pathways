@@ -1,0 +1,15 @@
+BAHRI WORLD PATHWAYS — IMAGE UPDATE
+
+This package updates the existing website with:
+- A natural travel photograph in the homepage hero visual.
+- 11 destination/service photographs in the HOW WE CAN HELP cards.
+- Responsive image sizing for desktop and mobile.
+- Existing page content, WhatsApp links, Botpress chatbot, visitor counter, Google Analytics, and other pages retained from the supplied ZIP.
+
+DEPLOYMENT
+1. Extract this ZIP on your computer.
+2. Open the extracted folder in your existing Cloudflare Pages deployment workflow.
+3. Deploy the full folder to the existing project.
+4. After deployment, check the homepage on desktop and mobile.
+
+Do not deploy only index.html or only the assets folder; deploy the complete package.

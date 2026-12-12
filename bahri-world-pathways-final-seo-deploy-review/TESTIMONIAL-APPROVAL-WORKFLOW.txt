@@ -1,0 +1,21 @@
+BAHRI WORLD PATHWAYS — CLIENT TESTIMONIAL SUBMISSION UPDATE
+
+What changed:
+- Updated /customer-testimonials/ with a client testimonial submission form.
+- Captures client name, optional email, destination, service type, optional rating, requested display name and written experience.
+- Requires explicit consent for private review/publication consideration and consent to send the submission through WhatsApp and email.
+- Added separate WhatsApp and email actions addressed to +91 78128 00007 and Bahriworldpathways@gmail.com.
+- Added a clear PENDING MANUAL REVIEW notice. The form does not publish any testimonial.
+- Updated the homepage Client Experiences call-to-action to open the submission page.
+- Updated the Privacy Policy to explain the form and its data handling.
+
+Important delivery limitation:
+This is a static website. It prepares the same submission for WhatsApp and email, but does not automatically transmit it or store it on a server. The visitor must open each destination and press Send. For automatic dual delivery, a secure backend/form service and configuration would be required.
+
+Approval workflow:
+1. Client submits the form and sends it to both channels.
+2. Bahri World Pathways reviews the message privately and verifies the client's permission.
+3. Business checks any visa/admission outcome claim and supporting evidence before considering publication.
+4. Only an approved testimonial is manually added to the public Client Experiences section.
+
+No sample or fabricated testimonials have been added. Existing website pages, Botpress integration, WhatsApp contact, visitor counter, analytics and other tools are retained from the source package.

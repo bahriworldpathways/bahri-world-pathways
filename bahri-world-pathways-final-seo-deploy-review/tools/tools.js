@@ -1,0 +1,9 @@
+
+(function(){
+ const menuButton=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav-links');
+ if(menuButton&&nav){menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰'}));}
+ const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
+ const date=document.querySelector('#appointment-form input[name="date"]');if(date){const today=new Date();const local=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);date.min=local;}
+ function sendForm(form){if(!form.reportValidity())return;const data=new FormData(form);const label=form.dataset.toolForm||'Website enquiry';const lines=['Hello Bahri World Pathways,','','I would like assistance with: '+label,''];for(const [key,value] of data.entries()){if(String(value).trim())lines.push(key.replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase())+': '+value)}lines.push('','Please contact me to discuss the next steps.');const url='https://wa.me/917812800007?text='+encodeURIComponent(lines.join('\n'));const w=window.open(url,'_blank','noopener');const feedback=form.querySelector('.form-feedback');if(feedback)feedback.textContent=w?'WhatsApp is opening with your details. Please review the message and press Send.':'Please allow pop-ups to open WhatsApp, or contact us directly at +91 78128 00007.';if(typeof window.gtag==='function')window.gtag('event','tool_enquiry_opened',{tool_name:label});}
+ document.querySelectorAll('[data-tool-form]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();sendForm(form)}));
+})();
